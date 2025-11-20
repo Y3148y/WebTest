@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="160" viewBox="0 0 600 160">
+  <defs>
+    <linearGradient id="cp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a8f6a"/>
+      <stop offset="1" stop-color="#78c2a4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="160" fill="#f7fbf8"/>
+  <!-- 香樟叶抽象图形 -->
+  <g fill="url(#cp)" opacity="0.85">
+    <path d="M160 120 C 140 90, 180 60, 220 70 C 260 80, 280 120, 240 130 C 210 136, 180 140, 160 120 Z"/>
+    <path d="M320 120 C 300 90, 340 60, 380 70 C 420 80, 440 120, 400 130 C 370 136, 340 140, 320 120 Z" opacity="0.9"/>
+    <path d="M240 96 C 230 84, 246 72, 266 74 C 286 76, 296 96, 278 102 C 266 106, 252 106, 240 96 Z" opacity="0.7"/>
+  </g>
+</svg>

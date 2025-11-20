@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>江西非遗跨境电商 | 让赣鄱非遗走向世界</title>
+    <meta name="description" content="江西非物质文化遗产跨境电商平台：展示景德镇手工制瓷、抚州傩面具、铅山连四纸、赣南采茶戏等非遗项目，提供合规、物流、平台上架与海外营销解决方案。" />
+    <meta name="keywords" content="江西, 非遗, 跨境电商, 景德镇, 傩面具, 连四纸, 赣南采茶戏, 出海, TikTok Shop, Etsy, Amazon" />
+    <!-- 字体：艺术标题与正文字体（可离线替换为本地字体） -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" href="assets/logo.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- 背景：巨大的香樟树（虚化） -->
+    <div class="bg-camphor" aria-hidden="true"></div>
+    <!-- 背景：香樟叶缓慢掉落 -->
+    <div class="bg-leaves" aria-hidden="true"></div>
+    <!-- 动态容器：脐橙与点击粒子 -->
+    <div id="dynamic-container" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="江西非遗跨境电商">
+          <img src="assets/logo.svg" alt="Logo" class="logo" />
+          <span class="brand-text">江西非遗跨境电商</span>
+        </a>
+        <nav class="nav" aria-label="主导航">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+          <ul id="nav-menu" class="nav-menu">
+            <li><a href="#home" data-i18n="nav.home">首页</a></li>
+            <li><a href="#jiangxi" data-i18n="nav.jiangxi">地域风物</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">非遗项目</a></li>
+            <li><a href="#solutions" data-i18n="nav.solutions">跨境方案</a></li>
+            <li><a href="#panel" data-i18n="nav.panel">互动面板</a></li>
+            <li><a href="#gallery" data-i18n="nav.gallery">非遗影像展</a></li>
+            <li><a href="#cases" data-i18n="nav.cases">成功案例</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">联系我们</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="语言切换">
+          <button data-lang="zh" class="lang-btn active">中文</button>
+          <button data-lang="en" class="lang-btn">EN</button>
+        </div>
+        <div class="font-switch" role="group" aria-label="字体模式切换">
+          <button class="font-btn" data-font="art" title="艺术模式">艺</button>
+          <button class="font-btn" data-font="standard" title="标准模式">标</button>
+        </div>
+        <div class="theme-switch" role="group" aria-label="主题配色切换">
+          <button class="theme-btn" data-theme="rose" title="玫红"></button>
+          <button class="theme-btn" data-theme="violet" title="紫"></button>
+          <button class="theme-btn" data-theme="indigo" title="靛蓝"></button>
+          <button class="theme-btn" data-theme="emerald" title="青绿"></button>
+          <button class="theme-btn" data-theme="gold" title="金"></button>
+          <button class="theme-btn" data-theme="orange" title="橙"></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app">
+      <!-- Hero -->
+      <section id="home" class="hero section">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1 data-i18n="hero.title">江西非遗跨境电商</h1>
+            <p class="subtitle" data-i18n="hero.subtitle">让赣鄱非遗走向世界，连接手艺与全球消费者</p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn primary" data-i18n="hero.cta1">项目合作</a>
+              <a href="#solutions" class="btn outline" data-i18n="hero.cta2">下载白皮书</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img src="assets/pattern.svg" alt="Jiangxi culture abstract pattern" />
+            <!-- 赣江与鄱阳湖抽象波浪动画 -->
+            <svg class="hero-waves" viewBox="0 0 600 120" aria-hidden="true">
+              <g class="wave wave-1">
+                <path d="M0 60 Q 150 20 300 60 T 600 60" fill="none" stroke="#2a6fb3" stroke-width="3" opacity="0.5" />
+              </g>
+              <g class="wave wave-2">
+                <path d="M0 80 Q 150 40 300 80 T 600 80" fill="none" stroke="#1a8f6a" stroke-width="3" opacity="0.4" />
+              </g>
+              <g class="wave wave-3">
+                <path d="M0 100 Q 150 60 300 100 T 600 100" fill="none" stroke="#2a6fb3" stroke-width="2" opacity="0.3" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Jiangxi 风物 -->
+      <section id="jiangxi" class="section">
+        <div class="container">
+          <h2 class="section-title" data-i18n="jiangxi.title">江西地域风物</h2>
+          <p class="section-desc" data-i18n="jiangxi.desc">以滕王阁、庐山、赣江与鄱阳湖、香樟树为线索，展现江西山水与人文气韵。</p>
+          <div class="landscape-grid">
+            <article class="land-card">
+              <img src="assets/tengwang.svg" alt="滕王阁剪影" />
+              <div class="land-info">
+                <h3 data-i18n="jiangxi.tengwang">滕王阁</h3>
+                <p data-i18n="jiangxi.tengwang.desc">名楼地标与文化名片，联动非遗文创打造城市符号。</p>
+              </div>
+            </article>
+            <article class="land-card">
+              <img src="assets/lushan.svg" alt="庐山山峦剪影" />
+              <div class="land-info">
+                <h3 data-i18n="jiangxi.lushan">庐山</h3>
+                <p data-i18n="jiangxi.lushan.desc">云中山城与自然美学，融合手工与自然材料的创作灵感。</p>
+              </div>
+            </article>
+            <article class="land-card">
+              <img src="assets/river.svg" alt="赣江与鄱阳湖波纹" />
+              <div class="land-info">
+                <h3 data-i18n="jiangxi.river">赣江·鄱阳湖</h3>
+                <p data-i18n="jiangxi.river.desc">水系孕育的商贸与手工传统，讲述江西与世界的连接。</p>
+              </div>
+            </article>
+            <article class="land-card">
+              <img src="assets/camphor.svg" alt="香樟树叶剪影" />
+              <div class="land-info">
+                <h3 data-i18n="jiangxi.camphor">香樟树</h3>
+                <p data-i18n="jiangxi.camphor.desc">城市树与生活记忆，延伸为木艺、香氛与生活美学。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title" data-i18n="projects.title">非遗项目精选</h2>
+          <p class="section-desc" data-i18n="projects.desc">围绕江西代表性非遗项目，打造可标准化、可出海的特色商品与体验。</p>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-media media-ceramics" aria-hidden="true"></div>
+              <div class="card-content">
+                <h3 data-i18n="projects.ceramics.title">景德镇手工制瓷</h3>
+                <p data-i18n="projects.ceramics.desc">联合工坊与大师，开发国际化产品线（茶具、摆件、礼品）。</p>
+                <ul class="tags">
+                  <li>SKU</li><li>OEM/ODM</li><li>海运/空运</li>
+                </ul>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-media media-nuo" aria-hidden="true"></div>
+              <div class="card-content">
+                <h3 data-i18n="projects.mask.title">抚州傩面具</h3>
+                <p data-i18n="projects.mask.desc">非遗IP授权与文创周边，结合节庆营销与短视频传播。</p>
+                <ul class="tags">
+                  <li>文创</li><li>授权</li><li>社媒营销</li>
+                </ul>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-media media-paper" aria-hidden="true"></div>
+              <div class="card-content">
+                <h3 data-i18n="projects.paper.title">铅山连四纸</h3>
+                <p data-i18n="projects.paper.desc">以手工纸为基底，拓展书写、版画与装饰应用的海外市场。</p>
+                <ul class="tags">
+                  <li>工艺纸</li><li>艺术衍生</li><li>Etsy</li>
+                </ul>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-media media-tea" aria-hidden="true"></div>
+              <div class="card-content">
+                <h3 data-i18n="projects.tea.title">赣南采茶戏</h3>
+                <p data-i18n="projects.tea.desc">文化演出与数字IP联动，打造内容+商品的出海组合拳。</p>
+                <ul class="tags">
+                  <li>内容出海</li><li>IP联动</li><li>周边开发</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 互动动态面板 -->
+      <section id="panel" class="section">
+        <div class="container">
+        <h2 class="section-title page-title">
+            锦绣江西 · 互动动态面板
+          </h2>
+          <div class="btn-group" role="tablist" aria-label="互动面板">
+            <button class="tab-btn active" data-tab="0">滕王阁</button>
+            <button class="tab-btn" data-tab="1">庐山</button>
+            <button class="tab-btn" data-tab="2">赣鄱水系</button>
+          </div>
+          <div class="content-wrapper" aria-live="polite">
+            <div class="content-track">
+              <article class="content-card">
+                <div class="content-media">
+                  <img src="assets/tengwang.svg" alt="滕王阁剪影" />
+                </div>
+                <div class="content-info">
+                  <h3>滕王阁 · 城市文化名片</h3>
+                  <p>融入非遗文创与城市符号，打造具有故事性的出海产品矩阵。</p>
+                </div>
+              </article>
+              <article class="content-card">
+                <div class="content-media">
+                  <img src="assets/lushan.svg" alt="庐山山峦剪影" />
+                </div>
+                <div class="content-info">
+                  <h3>庐山 · 自然美学</h3>
+                  <p>以自然材料与工艺灵感，连接生态美学与当代生活方式。</p>
+                </div>
+              </article>
+              <article class="content-card">
+                <div class="content-media">
+                  <img src="assets/river.svg" alt="赣江与鄱阳湖波纹" />
+                </div>
+                <div class="content-info">
+                  <h3>赣鄱水系 · 商贸与手艺</h3>
+                  <p>水路孕育的工艺传统与商贸精神，讲述江西与世界的连接。</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery 非遗影像展 -->
+      <section id="gallery" class="section alt">
+        <div class="container">
+          <h2 class="section-title" data-i18n="gallery.title">非遗影像展</h2>
+          <p class="section-desc" data-i18n="gallery.desc">用图片与轻动画展示工艺过程与文化细节，支持替换为您的真实素材。</p>
+          <div class="carousel" aria-label="非遗影像轮播">
+            <div class="slides">
+              <figure class="slide img-ceramics">
+                <figcaption data-i18n="gallery.ceramics">景德镇拉坯与施釉</figcaption>
+              </figure>
+              <figure class="slide img-nuo">
+                <figcaption data-i18n="gallery.nuo">傩面具雕刻与彩绘</figcaption>
+              </figure>
+              <figure class="slide img-paper">
+                <figcaption data-i18n="gallery.paper">连四纸手工抄纸</figcaption>
+              </figure>
+              <figure class="slide img-tea">
+                <figcaption data-i18n="gallery.tea">赣南采茶戏与舞台</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-controls">
+              <button class="prev" aria-label="上一张">‹</button>
+              <button class="next" aria-label="下一张">›</button>
+            </div>
+            <div class="dots" role="tablist" aria-label="轮播页码"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solutions -->
+      <section id="solutions" class="section alt">
+        <div class="container">
+          <h2 class="section-title" data-i18n="solutions.title">跨境电商一体化解决方案</h2>
+          <div class="solutions-grid">
+            <div class="solution-item">
+              <h3 data-i18n="solutions.compliance.title">合规与准入</h3>
+              <p data-i18n="solutions.compliance.desc">原产地、材质与认证支持（FDA/CE/REACH），品牌与商标策略咨询。</p>
+            </div>
+            <div class="solution-item">
+              <h3 data-i18n="solutions.platform.title">平台上架与运营</h3>
+              <p data-i18n="solutions.platform.desc">Amazon、Etsy、TikTok Shop、Shopee、Lazada 等多平台多店策略。</p>
+            </div>
+            <div class="solution-item">
+              <h3 data-i18n="solutions.logistics.title">国际物流与履约</h3>
+              <p data-i18n="solutions.logistics.desc">海外仓、FBA、直邮与定制包装，提升客户体验与评价。</p>
+            </div>
+            <div class="solution-item">
+              <h3 data-i18n="solutions.marketing.title">内容与营销</h3>
+              <p data-i18n="solutions.marketing.desc">短视频/直播、达人合作、品牌故事讲述与多语种素材制作。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cases -->
+      <section id="cases" class="section">
+        <div class="container">
+          <h2 class="section-title" data-i18n="cases.title">成功案例（示例）</h2>
+          <div class="case-list">
+            <div class="case-item">
+              <div class="case-badge">案例 A</div>
+              <p data-i18n="cases.a">景德镇茶具在 Etsy 上线 90 天，月均销售 300+，复购率 18%。</p>
+            </div>
+            <div class="case-item">
+              <div class="case-badge">案例 B</div>
+              <p data-i18n="cases.b">傩面具文创周边在 TikTok Shop 直播间转化率提升至 6.3%。</p>
+            </div>
+            <div class="case-item">
+              <div class="case-badge">案例 C</div>
+              <p data-i18n="cases.c">铅山纸艺与版画合作，海外众筹达成率 240%。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section alt">
+        <div class="container">
+          <h2 class="section-title" data-i18n="contact.title">联系我们</h2>
+          <p class="section-desc" data-i18n="contact.desc">欢迎机构、工坊与品牌方咨询合作，获取跨境出海白皮书与项目评估。</p>
+          <form class="contact-form" aria-label="联系表单">
+            <div class="form-row">
+              <label for="name" data-i18n="contact.name">姓名</label>
+              <input id="name" name="name" type="text" placeholder="张三" required />
+            </div>
+            <div class="form-row">
+              <label for="org" data-i18n="contact.org">机构/品牌</label>
+              <input id="org" name="org" type="text" placeholder="景德镇××工坊" />
+            </div>
+            <div class="form-row">
+              <label for="email" data-i18n="contact.email">邮箱</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message" data-i18n="contact.message">需求描述</label>
+              <textarea id="message" name="message" rows="4" placeholder="请简述您的项目、产品或目标市场…"></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn primary" data-i18n="contact.submit">提交</button>
+            </div>
+            <p class="form-tip" data-i18n="contact.tip">提交后我们将在 1-2 个工作日内与您联系。</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> 江西非遗跨境电商 · <span data-i18n="footer.rights">保留所有权利</span></p>
+        <ul class="footer-links">
+          <li><a href="#" data-i18n="footer.policy">隐私政策</a></li>
+          <li><a href="#" data-i18n="footer.terms">服务条款</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
